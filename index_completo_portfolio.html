@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portfolio Web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 1. NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Mi Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="#perfil">Sobre mí</a></li>
+      <li><a href="#estudios">Estudios</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+    </ul>
+    <div>
+      <button id="btn-abrir-login" class="btn-login">Iniciar Sesión</button>
+      <button id="btn-logout" class="btn-logout solo-admin">Cerrar Sesión</button>
+    </div>
+  </nav>
+
+  <!-- CAJA DE LOGIN (Oculta por defecto) -->
+  <div id="modal-login" class="modal oculto">
+    <div class="modal-contenido">
+      <h3>Acceso Dueño</h3>
+      <input type="text" id="input-user" placeholder="Usuario (ej: admin)">
+      <input type="password" id="input-pass" placeholder="Contraseña (ej: 1234)">
+      <div class="modal-botones">
+        <button id="btn-ingresar" class="btn-guardar">Entrar</button>
+        <button id="btn-cerrar-modal" class="btn-cancelar">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="contenedor">
+
+    <!-- 2. FOTO DEL USUARIO Y DESCRIPCIÓN -->
+    <section id="perfil" class="seccion-perfil">
+      <img id="foto-usuario" src="" alt="Foto de perfil" class="foto-perfil">
+      <div class="info-perfil">
+        <h1 id="nombre-usuario">Cargando...</h1>
+        <p id="descripcion-usuario">Cargando información desde el servidor...</p>
+      </div>
+
+      <!-- Contenedor dinámico de Redes Sociales -->
+      <div id="lista-redes" class="redes-sociales"></div>
+
+      <!-- Formulario de edición (Solo visible cuando el dueño inicia sesión) -->
+      <div class="panel-edicion solo-admin">
+        <h4>Editar mi Perfil</h4>
+        <input type="text" id="edit-nombre" placeholder="Tu Nombre">
+        <input type="text" id="edit-foto" placeholder="URL de tu foto">
+        <textarea id="edit-descripcion" rows="3" placeholder="Tu descripción"></textarea>
+        <button id="btn-guardar-perfil" class="btn-guardar">Guardar Cambios del Perfil</button>
+      </div>
+
+      <!-- Edición de Redes Sociales -->
+      <div class="panel-edicion solo-admin">
+        <h4>Editar Redes Sociales (Deja vacío lo que no uses)</h4>
+        <input type="url" id="red-instagram" placeholder="URL de Instagram">
+        <input type="url" id="red-github" placeholder="URL de GitHub">
+        <input type="url" id="red-linkedin" placeholder="URL de LinkedIn">
+        <input type="url" id="red-x" placeholder="URL de X (Twitter)">
+        <input type="url" id="red-facebook" placeholder="URL de Facebook">
+        <button id="btn-guardar-redes" class="btn-guardar">Guardar Redes Sociales</button>
+      </div>
+    </section>
+
+    <!-- 3. ESTUDIOS -->
+    <section id="estudios" class="seccion">
+      <h2>📚 Estudios</h2>
+      <div id="lista-estudios" class="grilla-tarjetas"></div>
+
+      <div class="panel-edicion solo-admin">
+        <h4>+ Agregar Estudio</h4>
+        <input type="text" id="est-titulo" placeholder="Título o Curso">
+        <input type="text" id="est-institucion" placeholder="Institución">
+        <input type="text" id="est-anio" placeholder="Año (ej: 2023 - 2025)">
+        <button onclick="agregarEstudio()" class="btn-guardar">Agregar Estudio</button>
+      </div>
+    </section>
+
+    <!-- 4. HABILIDADES -->
+    <section id="habilidades" class="seccion">
+      <h2>⚡ Habilidades</h2>
+      <div id="lista-habilidades" class="grilla-habilidades"></div>
+
+      <div class="panel-edicion solo-admin">
+        <h4>+ Agregar Habilidad</h4>
+        <input type="text" id="hab-nombre" placeholder="Ej: JavaScript, MySQL, Inglés...">
+        <select id="hab-nivel">
+          <option value="Básico">Básico</option>
+          <option value="Intermedio">Intermedio</option>
+          <option value="Avanzado">Avanzado</option>
+        </select>
+        <button onclick="agregarHabilidad()" class="btn-guardar">Agregar Habilidad</button>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCIA LABORAL -->
+    <section id="experiencia" class="seccion">
+      <h2>💼 Experiencia Laboral</h2>
+      <div id="lista-experiencia" class="grilla-tarjetas"></div>
+
+      <div class="panel-edicion solo-admin">
+        <h4>+ Agregar Experiencia</h4>
+        <input type="text" id="exp-puesto" placeholder="Puesto o Rol">
+        <input type="text" id="exp-empresa" placeholder="Empresa o Cliente">
+        <input type="text" id="exp-anio" placeholder="Período (ej: 2024)">
+        <textarea id="exp-detalle" rows="2" placeholder="Breve descripción de tareas"></textarea>
+        <button onclick="agregarExperiencia()" class="btn-guardar">Agregar Experiencia</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 6. FOOTER SIMPLE -->
+  <footer class="footer">
+    <p>© 2026 - Mi Portfolio Personal | Desarrollado con HTML, CSS, JS y Node.js</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

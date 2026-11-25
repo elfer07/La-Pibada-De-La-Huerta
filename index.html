@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Pibada de la Huerta</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <!-- Reemplaza 'logo.png' por el nombre de tu archivo de imagen -->
+    <img src="logo.jpeg" alt="Logo de La Pibada de la Huerta" class="header-logo">
+    <h1>La Pibada de la Huerta</h1>
+    <p>Un rincón neón donde crecen sueños y tomates</p>
+  </header>
+
+  <!-- ===== DESCRIPCIÓN ===== -->
+  <section class="descripcion">
+    <div class="contenedor">
+      <h2>Sobre la huerta</h2>
+      <p>
+        La Pibada de la Huerta nació en la primavera de 2021 en un pequeño patio trasero.
+        Lo que empezó como un experimento con unas pocas semillas de albahaca,
+        hoy es un espacio lleno de vida donde conviven tomates, lechugas,
+        zanahorias, aromáticas y muchas flores que atraen abejas y mariposas.
+      </p>
+      <p>
+        Cultivamos de forma orgánica, sin químicos, respetando los ciclos
+        naturales de la tierra. Cada temporada trae nuevos aprendizajes,
+        colores y sabores. Este sitio es un homenaje a la paciencia de
+        sembrar y a la alegría de cosechar.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== GALERÍA ===== -->
+  <section class="galeria">
+    <div class="contenedor">
+      <h2>Galería</h2>
+      <div class="galeria-grid" id="galeriaGrid">
+        <!-- Las imágenes se generan con JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AUTOR ===== -->
+  <section class="autor">
+    <div class="contenedor">
+      <h2>Sobre el autor</h2>
+      <div class="autor-card">
+        <img
+          class="autor-foto"
+          src="https://images.unsplash.com/photo-1740252117044-2af197eea287?q=80&w=2500&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          alt="Foto del autor"
+        />
+        <div class="autor-info">
+          <h3>Nico Gallo</h3>
+          <p class="rol">Jardín & Código</p>
+          <p>
+            Apasionada por la naturaleza y la tecnología. Cuando no está
+            cuidando la huerta, escribe código y comparte sus aprendizajes
+            sobre jardinería orgánica y desarrollo web. Cree que los mejores
+            proyectos crecen con paciencia, igual que las plantas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>Hecho con <span class="corazon">♥</span> y tierra fértil 🌻</p>
+    <p>&copy; 2026 La Pibada de la Huerta — Todos los derechos reservados</p>
+    <div class="redes">🌿 🍅 🌻 🥕</div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-cerrar" id="lightboxCerrar" aria-label="Cerrar">×</button>
+    <img id="lightboxImg" src="" alt="Imagen ampliada" />
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
