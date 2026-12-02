@@ -1,27 +1,39 @@
 // ===== DATOS DE LA GALERÍA =====
 const imagenes = [
     {
-    src: "https://images.unsplash.com/photo-1592419044706-39796d40f98c?w=800",
+    src: "images/1.jpeg",
     caption: "Lechugas frescas de la mañana"
     },
     {
-    src: "https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=800",
+    src: "images/2.jpeg",
     caption: "Tomates madurando al sol"
     },
     {
-    src: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=800",
+    src: "images/3.jpeg",
     caption: "Zanahorias recién cosechadas"
     },
     {
-    src: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800",
+    src: "images/4.jpeg",
     caption: "Plantas aromáticas"
     },
     {
-    src: "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=800",
+    src: "images/5.jpeg",
     caption: "Flores que atraen polinizadores"
     },
     {
-    src: "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?w=800",
+    src: "images/6.jpeg",
+    caption: "El rincón de la huerta"
+    },
+    {
+    src: "images/7.jpeg",
+    caption: "El rincón de la huerta"
+    },
+    {
+    src: "images/8.jpeg",
+    caption: "El rincón de la huerta"
+    },
+    {
+    src: "images/9.jpeg",
     caption: "El rincón de la huerta"
     }
 ];
