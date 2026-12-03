@@ -2,39 +2,39 @@
 const imagenes = [
     {
     src: "images/1.jpeg",
-    caption: "Lechugas frescas de la mañana"
+    caption: "Remolachas"
     },
     {
     src: "images/2.jpeg",
-    caption: "Tomates madurando al sol"
+    caption: "Tomates"
     },
     {
     src: "images/3.jpeg",
-    caption: "Zanahorias recién cosechadas"
+    caption: "Zapallos"
     },
     {
     src: "images/4.jpeg",
-    caption: "Plantas aromáticas"
+    caption: "Compañeros de la Huerta"
     },
     {
     src: "images/5.jpeg",
-    caption: "Flores que atraen polinizadores"
+    caption: "Compañeros de la Huerta"
     },
     {
     src: "images/6.jpeg",
-    caption: "El rincón de la huerta"
+    caption: "Compañeros de la Huerta"
     },
     {
     src: "images/7.jpeg",
-    caption: "El rincón de la huerta"
+    caption: "Trabajando en la Huerta"
     },
     {
     src: "images/8.jpeg",
-    caption: "El rincón de la huerta"
+    caption: "Trabajando en la Huerta"
     },
     {
     src: "images/9.jpeg",
-    caption: "El rincón de la huerta"
+    caption: "Trabajando en la Huerta"
     }
 ];
 
